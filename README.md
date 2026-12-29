@@ -1,2 +1,6 @@
 # dotnet-enterprise-development
 C# and .NET examples for enterprise APIs, background processing, data access, and application architecture.
+
+## Projects
+
+- [background-job-queue](background-job-queue/) - C#/.NET background job queue using Channels, multiple workers, retries with exponential backoff and backpressure.

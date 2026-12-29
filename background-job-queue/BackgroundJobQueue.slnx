@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BackgroundJobQueue/BackgroundJobQueue.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BackgroundJobQueue.Tests/BackgroundJobQueue.Tests.csproj" />
+  </Folder>
+</Solution>
