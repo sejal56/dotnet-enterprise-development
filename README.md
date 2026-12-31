@@ -4,3 +4,4 @@ C# and .NET examples for enterprise APIs, background processing, data access, an
 ## Projects
 
 - [background-job-queue](background-job-queue/) - C#/.NET background job queue using Channels, multiple workers, retries with exponential backoff and backpressure.
+- [cqrs-mediator-api](cqrs-mediator-api/) - .NET minimal API for product inventory using a custom CQRS mediator, validation pipeline behaviors and result types.
