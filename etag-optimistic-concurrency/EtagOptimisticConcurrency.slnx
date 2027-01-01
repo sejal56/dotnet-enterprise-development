@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EtagOptimisticConcurrency/EtagOptimisticConcurrency.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EtagOptimisticConcurrency.Tests/EtagOptimisticConcurrency.Tests.csproj" />
+  </Folder>
+</Solution>
