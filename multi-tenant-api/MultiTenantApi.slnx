@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MultiTenantApi/MultiTenantApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MultiTenantApi.Tests/MultiTenantApi.Tests.csproj" />
+  </Folder>
+</Solution>
